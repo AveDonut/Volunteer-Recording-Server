@@ -50,6 +50,12 @@ Run with `--help` to see full optional arguments list.
 Go to URL `http://<IP_of_host>:3004`, which will be shown in the console
 as the server starts up.
 
+When the server starts for the first time, it automatically creates an
+administrator user named `Admin` with the last four phone number digits
+`0000` and the password `admin`. Please make sure you update the
+password as soon as possible to something more secure. You can change
+this information in the admin edit users panel.
+
 
 ## Configuration
 The main configuration file is saved in a folder controlled by
