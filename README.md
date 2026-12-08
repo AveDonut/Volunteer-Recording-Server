@@ -4,6 +4,7 @@ Webserver to help keep track of volunteer hours.
 [![Tests](https://github.com/CoolCat467/Volunteer-Recording-Server/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CoolCat467/Volunteer-Recording-Server/actions/workflows/ci.yml)
 <!-- BADGIE TIME -->
 
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/CoolCat467/Volunteer-Recording-Server/main.svg)](https://results.pre-commit.ci/latest/github/CoolCat467/Volunteer-Recording-Server/main)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
 
 <!-- END BADGIE TIME -->
@@ -11,15 +12,30 @@ Webserver to help keep track of volunteer hours.
 On default, the web server is hosted on port `3004`.
 This can be changed in the configuration file (more info below)
 
-## Installation
-```console
-pip install git+https://github.com/CoolCat467/Volunteer-Recording-Server.git
-```
 
 ## Setup
 Create a file named `.env` and set up the cookie secret.
 ```
-COOKIE_SECRET=Don't use this example key.
+COOKIE_SECRET=Do-not-use-this-example-key
+```
+
+
+## Running via Docker
+Clone the repository and run the following:
+```console
+docker build -t volunteer-recording .
+docker run --rm --env-file .env -p 8000:3004 volunteer-recording
+```
+
+This will run the project and expose it on port `8000` instead of `3004`
+like default, change to whatever you need. Remember to change `3004` to
+match whatever port you have the server configured to run on if you
+change the configuration file.
+
+
+## Installation
+```console
+pip install git+https://github.com/CoolCat467/Volunteer-Recording-Server.git
 ```
 
 
