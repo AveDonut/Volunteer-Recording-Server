@@ -31,7 +31,7 @@ This will run the project and expose it on port `8000` instead of `3004`
 like default, change to whatever you need. Remember to change `3004` to
 match whatever port you have the server configured to run on if you
 change the configuration file. Unless you have docker bind to the public
-address, use 127.0.0.1:8000 to view the site.
+address, use `127.0.0.1:8000` to view the site.
 
 
 ## Installation
